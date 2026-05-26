@@ -10,5 +10,11 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Print message
-        run: echo "Hello from GitHub Actions"
+      - name: Print greeting
+        run: echo "Hello Raja, this workflow ran successfully"
+
+      - name: Print current date
+        run: date
+
+      - name: Print current folder
+        run: pwd
